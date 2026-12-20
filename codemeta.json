@@ -1,0 +1,14 @@
+{
+  "@context": "https://doi.org/10.5063/schema/codemeta-2.0",
+  "@type": "SoftwareSourceCode",
+  "name": "Golden-window conjecture, Theorem 3.2(3): conditional Lean formalisation (Palomar Registry submission)",
+  "description": "Lean 4 formalisation of Theorem 3.2(3) of the golden-window paper, conditional on the Lu-Steiner-Zou dimension formula as an explicit hypothesis. Registered with the Palomar Registry as PALOMAR-2026-12-19-000318 v1; registration is a proof replay, not a peer review.",
+  "author": [{ "@type": "Person", "@id": "https://orcid.org/0009-0000-1406-0547", "givenName": "Takuya", "familyName": "Nemoto" }],
+  "codeRepository": "https://github.com/cpsbvbng26-dotcom/golden-window-palomar",
+  "license": "https://spdx.org/licenses/MIT.html",
+  "programmingLanguage": "Lean 4",
+  "runtimePlatform": "Lean 4 (leanprover/lean4:v4.35.0-rc2) with Mathlib v4.35.0-rc2",
+  "softwareRequirements": ["Mathlib v4.35.0-rc2"],
+  "referencePublication": "https://doi.org/10.6084/m9.figshare.35050300",
+  "keywords": ["Lean 4", "Mathlib", "beta-transformation with a hole", "Hausdorff dimension"]
+}
