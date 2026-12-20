@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this formalisation, please cite it as below."
+title: "Golden-window conjecture, Theorem 3.2(3): conditional Lean formalisation (Palomar Registry submission)"
+abstract: "Lean 4 formalisation of Theorem 3.2(3) of the golden-window paper: along the curve where base and hole move together, the Hausdorff dimension of the survivor set is strictly increasing and continuous on the golden window, with end limits 0 and 1. The Lu-Steiner-Zou dimension formula is an explicit hypothesis, not proved here. Registered with the Palomar Registry as PALOMAR-2026-12-19-000318 v1; registration is a proof replay, not a peer review."
+type: software
+authors:
+  - family-names: Nemoto
+    given-names: Takuya
+    orcid: "https://orcid.org/0009-0000-1406-0547"
+repository-code: "https://github.com/cpsbvbng26-dotcom/golden-window-palomar"
+license: MIT
+keywords:
+  - Lean 4
+  - Mathlib
+  - beta-transformation with a hole
+  - Hausdorff dimension
+references:
+  - type: article
+    title: "Resolution of the Golden-Window Conjecture and Related Results on β-Transformations with a Hole and on the Trinity-Infinity Series II Game"
+    authors:
+      - family-names: Nemoto
+        given-names: Takuya
+    doi: 10.6084/m9.figshare.35050300
