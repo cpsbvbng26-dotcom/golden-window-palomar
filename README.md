@@ -54,6 +54,30 @@ no axioms beyond the three standard ones, kernel replay.
 Toolchain: `leanprover/lean4:v4.35.0-rc2` with the matching
 Mathlib, pinned in `lean-toolchain` and `lake-manifest.json`.
 
+CI (`.github/workflows/build.yml`) fetches the Mathlib cache and runs
+`lake build` on every push and pull request, and fails unless the only
+`sorry` in code is the deliberate one in `Challenge.lean`.  The Palomar
+judge (`lake comparator`) is not run in CI.
+
+## What is verified, and what is not
+
+Verified by Lean: Theorem 3.2(3) on the survivor set, from the stated
+definitions and the explicit `LiteratureHypotheses`.  Not verified: the
+Lu–Steiner–Zou dimension formula itself, the step from the survivor set
+to the equilibrium-payoff set of the conjecture, and box dimension.
+Theorems A–D are formalised in golden-window-resolution, not in this
+entry.  The Palomar registration
+`PALOMAR-2026-12-19-000318` v1 records a proof replay; it is not a peer
+review, and no human expert has reviewed the statement or the proof.
+
+## Use of language models
+
+The formalisation and this README were made with the language model
+Muse (Meta), as recorded under `automation` in `formalization.yaml`.
+Claude Code (Anthropic) added the CI, `CITATION.cff`, `codemeta.json`
+and the two sections above on 2026-12-21.  No language model is an
+author.
+
 ## Licence
 
 MIT.  See `LICENSE` at the repository root.
