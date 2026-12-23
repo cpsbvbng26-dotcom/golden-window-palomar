@@ -8,6 +8,10 @@ authors:
     given-names: Takuya
     orcid: "https://orcid.org/0009-0000-1406-0547"
 repository-code: "https://github.com/cpsbvbng26-dotcom/golden-window-palomar"
+identifiers:
+  - type: swh
+    value: "swh:1:snp:bec5faf25a14f2d9dc7f6af331287fcb2f8c3bc0"
+    description: "Software Heritage snapshot, 2026-12-23"
 license: MIT
 keywords:
   - Lean 4
