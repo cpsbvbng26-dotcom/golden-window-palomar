@@ -78,6 +78,13 @@ Claude Code (Anthropic) added the CI, `CITATION.cff`, `codemeta.json`
 and the two sections above on 2026-12-21.  No language model is an
 author.
 
+## Archive
+
+Software Heritage archived this repository on 2026-12-23 at 02:52 UTC, at the operator's request (Save code now): snapshot
+`swh:1:snp:bec5faf25a14f2d9dc7f6af331287fcb2f8c3bc0`, with `main` at
+`swh:1:rev:345abc66773174983003db7726556238573c60a4`. Later commits are not in this snapshot.
+The archive preserves the code; it is not a review and not an index.
+
 ## Licence
 
 MIT.  See `LICENSE` at the repository root.
