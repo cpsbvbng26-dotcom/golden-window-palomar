@@ -78,6 +78,17 @@ Claude Code (Anthropic) added the CI, `CITATION.cff`, `codemeta.json`
 and the two sections above on 2026-12-21.  No language model is an
 author.
 
+## merely-true
+
+The operator opened pull request #45 in `merely-true/merely-true` on
+2026-12-19, adding this formalisation as one Lean file,
+`MerelyTrue/GoldenWindow.lean`.  On 2027-01-02 it was still open and
+not merged.  The file as first proposed named Takuya Nemoto as its
+author and did not say that a language model made it.  On 2027-01-02
+Claude Code added that statement to the file's header, in a commit on
+the branch `add-golden-window` of the operator's fork.  The description
+of the pull request is empty, and this session cannot edit it.
+
 ## Archive
 
 Software Heritage archived this repository on 2026-12-23 at 02:52 UTC, at the operator's request (Save code now): snapshot
